@@ -22,8 +22,7 @@ section>h2{color:var(--wine);font-size:2rem;text-align:center;margin-bottom:6px}
 .photo{aspect-ratio:4/3;border-radius:16px;background:var(--soft) center/cover;box-shadow:0 8px 24px #0002;display:flex;align-items:center;justify-content:center;color:#a08c70;font-size:.9rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
 .card{background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 4px 16px #0001;display:flex;flex-direction:column}
-.img{position:relative;height:260px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:3.5rem;overflow:hidden}
-.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.img{position:relative;height:260px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:3.5rem;overflow:hidden}.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
 .body h3{font-size:1.05rem}
 .price{color:var(--wine);font-weight:700;font-size:1.2rem}
@@ -49,16 +48,17 @@ section>h2{color:var(--wine);font-size:2rem;text-align:center;margin-bottom:6px}
 #qr{display:flex;justify-content:center;margin:12px 0}
 textarea{width:100%;height:70px;font-size:.75rem;border-radius:8px;padding:8px;border:1px solid #ccc}
 footer{text-align:center;padding:30px;color:#7b6a60;font-size:.9rem}
+html{scroll-behavior:smooth}.sub{max-width:680px;margin-left:auto;margin-right:auto}
+.hbtns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}.hbtns .btn{text-decoration:none}.btn.line2{background:transparent;color:#fff;border:2px solid var(--gold)}
+.historia{align-items:start}.historia .fotos{display:flex;flex-direction:column;gap:20px;position:sticky;top:20px}.historia p{margin:0 0 14px}
+.mapa{position:relative;container-type:inline-size;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #0003;background:#f4ead2}.mapa>img{width:100%;display:block}
+.ponto{position:absolute;width:11.25%;transform:translate(-50%,-50%)}.ponto .foto{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;border:max(3px,.6cqw) solid #c79a3b;background:#fff7e3;box-shadow:0 .5cqw 1.2cqw #0004;display:flex;align-items:center;justify-content:center;font-size:3.5cqw}.ponto .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ponto b{position:absolute;left:50%;top:100%;transform:translate(-50%,-25%);background:#7a1f35;color:#fff;border:max(2px,.25cqw) solid #c79a3b;border-radius:3cqw;padding:.3cqw 1.6cqw;font:700 1.7cqw Georgia,serif;white-space:nowrap}
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:28px}.passo{background:#fff;border-radius:14px;padding:18px;box-shadow:0 4px 16px #0001;text-align:center}
+.passo span{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;align-items:center;justify-content:center;margin-bottom:6px}.passo h3{font-size:1.1rem;margin-bottom:6px;color:var(--wine)}.passo p{font-size:.9rem;margin:0}
+.sorteio{background:#fff6dd;border:2px dashed var(--gold);border-radius:14px;padding:20px 24px}.sorteio h3{color:var(--wine);margin-bottom:8px}.sorteio ul{padding-left:20px;margin:10px 0 0}.sorteio li{margin-bottom:8px}
+@media(max-width:700px){.historia .fotos{position:static}}
 @media(max-width:700px){.two{grid-template-columns:1fr}}
-.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:28px}
-.passo{background:#fff;border-radius:14px;padding:18px;box-shadow:0 4px 16px #0001;text-align:center}
-.passo span{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;align-items:center;justify-content:center;margin-bottom:6px}
-.passo h3{font-size:1.1rem;margin-bottom:6px;color:var(--wine)}
-.passo p{font-size:.9rem;margin:0}
-.sorteio{background:#fff6dd;border:2px dashed var(--gold);border-radius:14px;padding:20px 24px}
-.sorteio h3{color:var(--wine);margin-bottom:8px}
-.sorteio ul{padding-left:20px;margin:10px 0 0}
-.sorteio li{margin-bottom:8px}
 </style>
 </head>
 <body>
@@ -66,6 +66,7 @@ footer{text-align:center;padding:30px;color:#7b6a60;font-size:.9rem}
 <header>
   <h1>Ajude-nos a viajar em nossa lua de mel</h1>
   <p>Escolha um presente, envie o Pix e faça parte da nossa viagem pela Bélgica 🇧🇪</p>
+  <div class="hbtns"><a class="btn" href="#presenca">💌 Confirmar presença</a><a class="btn line2" href="#presentes">🎁 Ver presentes</a></div>
   <div class="total"><div class="bar"><i id="gbar"></i></div><div id="gtxt" style="margin-top:6px;text-align:center"></div></div>
 </header>
 
@@ -86,61 +87,40 @@ footer{text-align:center;padding:30px;color:#7b6a60;font-size:.9rem}
   </div>
 </section>
 
- <section style="background:var(--soft);max-width:none" id="presenca">
-  <div style="max-width:800px;margin:auto;text-align:center">
-    <h2 style="color:var(--wine);font-size:2rem">Confirme sua presença</h2><div class="line"></div>
-    <p class="sub">Será uma alegria ter você no nosso grande dia. Confirme sua presença pelo formulário, para nos organizarmos com carinho.</p>
-    <a class="btn" style="display:inline-block;text-decoration:none"
-       href="https://docs.google.com/forms/d/e/1FAIpQLSdOxEH77NIsR1Z8WKjLKgVDZ_1Qux-fdgO4987fPLQNjnWSZg/viewform"
-       target="_blank" rel="noopener">💌 Confirmar presença</a>
-  </div>
-</section>
-
-<!-- ====== SEÇÃO "NOSSA VIAGEM" (substitui a seção antiga) ====== -->
-<style>
-.mapa{position:relative;container-type:inline-size;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #0003;background:#f4ead2}
-.mapa>img{width:100%;display:block}
-.ponto{position:absolute;width:11.25%;transform:translate(-50%,-50%)}
-.ponto .foto{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;border:max(3px,.6cqw) solid #c79a3b;background:#fff7e3;box-shadow:0 .5cqw 1.2cqw #0004;display:flex;align-items:center;justify-content:center;font-size:3.5cqw}
-.ponto .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ponto b{position:absolute;left:50%;top:100%;transform:translate(-50%,-25%);background:#7a1f35;color:#fff;border:max(2px,.25cqw) solid #c79a3b;border-radius:3cqw;padding:.3cqw 1.6cqw;font:700 1.7cqw Georgia,serif;white-space:nowrap}
-</style>
 <section style="background:var(--soft);max-width:none">
   <div style="max-width:1000px;margin:auto">
     <h2>Nossa viagem</h2><div class="line"></div>
-    <p style="text-align:center;max-width:700px;margin:0 auto 28px">Nossa viagem começa em Bruxelas, capital da Bélgica e sede das instituições da União Europeia, onde o moderno encontra o medieval. Passaremos três dias entre a Grand Place, o Palácio Real, as Galerias Saint-Hubert e o Atomium, com um bate-volta a Leuven, cidade universitária e berço da Stella Artois.</p>
-
-<p style="text-align:center;max-width:700px;margin:0 auto 28px">Rumo ao norte, paramos em Mechelen para ver a torre inacabada da Catedral de São Rumoldo e seguimos para Antuérpia, a cidade dos diamantes, onde passaremos dois dias entre joalherias e cultura.</p>
-
-<p style="text-align:center;max-width:700px;margin:0 auto 28px">Depois, rumo ao oeste, três dias em Ghent, cidade universitária de vida noturna vibrante, que foi potência comercial medieval e pioneira têxtil da Revolução Industrial. Entre o Gravensteen, um dos castelos medievais mais preservados, e as igrejas de São Bavão e São Nicolau, provaremos ótimas cervejas e chocolates.</p>
-
-<p style="text-align:center;max-width:700px;margin:0 auto 28px">Terminamos em Bruges, a “Veneza do Norte”, de canais e ruas medievais: cenário perfeito para nossa lua de mel.</p>
+    <p style="text-align:center;max-width:760px;margin:0 auto 28px">Nossa viagem começa em Bruxelas, capital da Bélgica e sede das instituições da União Europeia, onde o moderno encontra o medieval. Passaremos três dias entre a Grand Place, o Palácio Real, as Galerias Saint-Hubert e o Atomium, com um bate-volta a Leuven, cidade universitária e berço da Stella Artois.<br><br>Rumo ao norte, paramos em Mechelen para ver a torre inacabada da Catedral de São Rumoldo e seguimos para Antuérpia, a cidade dos diamantes, onde passaremos dois dias entre joalherias e cultura.<br><br>Depois, rumo ao oeste, três dias em Ghent, cidade universitária de vida noturna vibrante, que foi potência comercial medieval e pioneira têxtil da Revolução Industrial. Entre o Gravensteen, um dos castelos medievais mais preservados, e as igrejas de São Bavão e São Nicolau, provaremos ótimas cervejas e chocolates.<br><br>Terminamos em Bruges, a "Veneza do Norte", de canais e ruas medievais: cenário perfeito para nossa lua de mel.</p>
     <div class="mapa">
       <img src="fotos/mapa-base.jpg" alt="Mapa da nossa viagem pela Bélgica">
-      <div class="ponto" style="left:12.50%;top:11.67%"><div class="foto">🏰<img src="fotos/ponto-bruges.png" alt="Bruges" onerror="this.remove()"></div><b>Bruges</b></div>
-      <div class="ponto" style="left:15.62%;top:35.83%"><div class="foto">🏰<img src="fotos/ponto-ghent.jpeg" alt="Ghent" onerror="this.remove()"></div><b>Ghent</b></div>
+      <div class="ponto" style="left:12.50%;top:11.67%"><div class="foto">🏰<img src="fotos/ponto-bruges.jpg" alt="Bruges" onerror="this.remove()"></div><b>Bruges</b></div>
+      <div class="ponto" style="left:15.62%;top:35.83%"><div class="foto">🏰<img src="fotos/ponto-gent.jpg" alt="Ghent" onerror="this.remove()"></div><b>Ghent</b></div>
       <div class="ponto" style="left:37.50%;top:52.50%"><div class="foto">🏛️<img src="fotos/ponto-bruxelas.jpg" alt="Bruxelas" onerror="this.remove()"></div><b>Bruxelas</b></div>
-      <div class="ponto" style="left:55.62%;top:8.33%"><div class="foto">🚉<img src="fotos/ponto-antuerpia.jpeg" alt="Antuérpia" onerror="this.remove()"></div><b>Antuérpia</b></div>
-      <div class="ponto" style="left:71.25%;top:24.17%"><div class="foto">⛪<img src="fotos/ponto-mechelen.png" alt="Mechelen" onerror="this.remove()"></div><b>Mechelen</b></div>
+      <div class="ponto" style="left:55.62%;top:8.33%"><div class="foto">🚉<img src="fotos/ponto-antuerpia.jpg" alt="Antuérpia" onerror="this.remove()"></div><b>Antuérpia</b></div>
+      <div class="ponto" style="left:71.25%;top:24.17%"><div class="foto">⛪<img src="fotos/ponto-mechelen.jpg" alt="Mechelen" onerror="this.remove()"></div><b>Mechelen</b></div>
       <div class="ponto" style="left:73.75%;top:45.42%"><div class="foto">🏛️<img src="fotos/ponto-leuven.jpg" alt="Leuven" onerror="this.remove()"></div><b>Leuven</b></div>
     </div>
   </div>
 </section>
 
-
+<section id="presenca" style="text-align:center">
+  <h2>Confirme sua presença</h2><div class="line"></div>
+  <p class="sub">Será uma alegria ter você no nosso grande dia. Confirme sua presença pelo formulário, para nos organizarmos com carinho.</p>
+  <a class="btn" style="display:inline-block;text-decoration:none" href="https://docs.google.com/forms/d/e/1FAIpQLSdOxEH77NIsR1Z8WKjLKgVDZ_1Qux-fdgO4987fPLQNjnWSZg/viewform" target="_blank" rel="noopener">💌 Confirmar presença</a>
+  <p style="margin-top:22px"><a href="#presentes" style="color:var(--wine);font-weight:700">Quer ir além? Veja como nos ajudar na lua de mel ↓</a></p>
+</section>
+<div id="presentes"></div>
 <div id="app"></div>
 
 <section style="max-width:900px">
   <h2>Como funciona</h2><div class="line"></div>
   <p class="sub">É rápido, sem cadastro e sem taxas. O dinheiro vai direto para nós, via Pix.</p>
-
   <div class="passos">
     <div class="passo"><span>1</span><h3>Escolha</h3><p>Use os botões <b>+</b> e <b>−</b> nos presentes que quiser. Pode escolher vários, e nos itens em cotas, mais de uma cota.</p></div>
     <div class="passo"><span>2</span><h3>Pague via Pix</h3><p>Clique em <b>Finalizar presente</b>. O QR Code e o código "copia e cola" já vêm com o valor certo. Um único Pix cobre tudo que você escolheu.</p></div>
     <div class="passo"><span>3</span><h3>Avise-nos</h3><p>Digite seu nome e clique em <b>Já paguei</b>. O WhatsApp abre com uma mensagem pronta, com seus presentes. É só anexar o comprovante e enviar.</p></div>
     <div class="passo"><span>4</span><h3>Receba a confirmação</h3><p>Conferimos o Pix e respondemos com o nosso agradecimento e, nos itens com sorteio, com os seus números da sorte.</p></div>
   </div>
-
   <div class="sorteio">
     <h3>🎁 Como funcionam os sorteios</h3>
     <p>Quatro presentes têm sorteio: <b>Alimentação</b> (vinho francês + chocolate belga), <b>Chocolate e waffles</b> (chocolate belga), <b>Cerveja belga</b> (uma garrafa) e <b>Hospedagem</b> (cerveja belga + chocolate). Todos os prêmios serão trazidos da Bélgica.</p>
@@ -202,13 +182,13 @@ const S=[
 {title:"Atrações",sub:"Experiências que queremos viver",items:[
  {id:"museu-choco",n:"Museu do Chocolate (Bruxelas)",p:200,t:1,got:0,e:"🍫"},
  {id:"catedral",n:"Catedral de Nossa Senhora (Antuérpia)",p:150,t:1,got:0,e:"⛪"},
- {id:"rsl",n:"Museu Red Star Line (Antuérpia)",p:150,t:1,got:0,e:"🚢",img:"RSL.jpg"},
+ {id:"rsl",n:"Museu Red Star Line (Antuérpia)",p:150,t:1,got:0,e:"🚢",img:"RSL.jpeg"},
  {id:"gravensteen",n:"Castelo dos Condes (Ghent)",p:150,t:1,got:0,e:"🏰"},
  {id:"belfort",n:"Campanário de Ghent",p:150,t:1,got:0,e:"🔔"},
  {id:"barco",n:"Passeio de barco pelos canais de Bruges",p:200,t:1,got:0,e:"⛴️"},
  {id:"santo-sangue",n:"Basílica do Santo Sangue (Bruges)",p:150,t:1,got:0,e:"✝️"}]},
 {title:"Hospedagem",sub:"Para termos um cantinho aconchegante",items:[
- {id:"hotel",n:"Cota de hospedagem",p:150,t:10,got:0,e:"🛏️",img:"hotel.jpg",prize:"🎁 Cada cota = 1 número no sorteio de cerveja belga + chocolate"}]}
+ {id:"hotel",n:"Cota de hospedagem",p:150,t:10,got:0,e:"🛏️",img:"hotel.jpeg",prize:"🎁 Cada cota = 1 número no sorteio de cerveja belga + chocolate"}]}
 ];
 
 /* ============ CÓDIGO ============ */
@@ -231,7 +211,7 @@ function render(){
     h+=`<section><h2>${s.title}</h2><div class="line"></div>${s.sub?`<p class="sub">${s.sub}</p>`:''}<div class="grid">${it.map(card).join("")}</div></section>`});
   const dn=all.filter(i=>left(i)<=0);
   const part=all.filter(i=>i.got>0&&left(i)>0);
-  if(dn.length||part.length)h+=`<section style="background:var(--soft);max-width:none"><div style="max-width:1000px;margin:auto"><h2>Já conquistamos ✨</h2><div class="line"></div><p class="sub">Graças a vocês, esses itens já estão garantidos</p><div class="grid">${[...dn,...part].map(i=>`<div class="card done"><div class="img" style="background-image:url(fotos/${i.id}.jpg)">${i.e}</div><div class="body"><h3>${i.n}</h3><span class="tag">${left(i)<=0?'✔ Completo':i.got+' de '+i.t+' cotas'}</span></div></div>`).join("")}</div></div></section>`;
+  if(dn.length||part.length)h+=`<section style="background:var(--soft);max-width:none"><div style="max-width:1000px;margin:auto"><h2>Já conquistamos ✨</h2><div class="line"></div><p class="sub">Graças a vocês, esses itens já estão garantidos</p><div class="grid">${[...dn,...part].map(i=>`<div class="card done"><div class="img">${i.e}<img src="fotos/${i.img||i.id+'.jpg'}" alt="${i.n}" onerror="this.remove()"></div><div class="body"><h3>${i.n}</h3><span class="tag">${left(i)<=0?'✔ Completo':i.got+' de '+i.t+' cotas'}</span></div></div>`).join("")}</div></div></section>`;
   $("app").innerHTML=h;
   const goal=all.reduce((a,i)=>a+i.p*i.t,0),got=all.reduce((a,i)=>a+i.p*i.got,0);
   $("gbar").style.width=(got/goal*100)+"%";
@@ -265,3 +245,4 @@ render();
 </script>
 </body>
 </html>
+
