@@ -93,11 +93,11 @@ html{scroll-behavior:smooth}.sub{max-width:680px;margin-left:auto;margin-right:a
     <p style="text-align:center;max-width:760px;margin:0 auto 28px">Nossa viagem começa em Bruxelas, capital da Bélgica e sede das instituições da União Europeia, onde o moderno encontra o medieval. Passaremos três dias entre a Grand Place, o Palácio Real, as Galerias Saint-Hubert e o Atomium, com um bate-volta a Leuven, cidade universitária e berço da Stella Artois.<br><br>Rumo ao norte, paramos em Mechelen para ver a torre inacabada da Catedral de São Rumoldo e seguimos para Antuérpia, a cidade dos diamantes, onde passaremos dois dias entre joalherias e cultura.<br><br>Depois, rumo ao oeste, três dias em Ghent, cidade universitária de vida noturna vibrante, que foi potência comercial medieval e pioneira têxtil da Revolução Industrial. Entre o Gravensteen, um dos castelos medievais mais preservados, e as igrejas de São Bavão e São Nicolau, provaremos ótimas cervejas e chocolates.<br><br>Terminamos em Bruges, a "Veneza do Norte", de canais e ruas medievais: cenário perfeito para nossa lua de mel.</p>
     <div class="mapa">
       <img src="fotos/mapa-base.jpg" alt="Mapa da nossa viagem pela Bélgica">
-      <div class="ponto" style="left:12.50%;top:11.67%"><div class="foto">🏰<img src="fotos/ponto-bruges.jpg" alt="Bruges" onerror="this.remove()"></div><b>Bruges</b></div>
-      <div class="ponto" style="left:15.62%;top:35.83%"><div class="foto">🏰<img src="fotos/ponto-gent.jpg" alt="Ghent" onerror="this.remove()"></div><b>Ghent</b></div>
+      <div class="ponto" style="left:12.50%;top:11.67%"><div class="foto">🏰<img src="fotos/ponto-bruges.png" alt="Bruges" onerror="this.remove()"></div><b>Bruges</b></div>
+      <div class="ponto" style="left:15.62%;top:35.83%"><div class="foto">🏰<img src="fotos/ponto-ghent.jpeg" alt="Ghent" onerror="this.remove()"></div><b>Ghent</b></div>
       <div class="ponto" style="left:37.50%;top:52.50%"><div class="foto">🏛️<img src="fotos/ponto-bruxelas.jpg" alt="Bruxelas" onerror="this.remove()"></div><b>Bruxelas</b></div>
-      <div class="ponto" style="left:55.62%;top:8.33%"><div class="foto">🚉<img src="fotos/ponto-antuerpia.jpg" alt="Antuérpia" onerror="this.remove()"></div><b>Antuérpia</b></div>
-      <div class="ponto" style="left:71.25%;top:24.17%"><div class="foto">⛪<img src="fotos/ponto-mechelen.jpg" alt="Mechelen" onerror="this.remove()"></div><b>Mechelen</b></div>
+      <div class="ponto" style="left:55.62%;top:8.33%"><div class="foto">🚉<img src="fotos/ponto-antuerpia.jpeg" alt="Antuérpia" onerror="this.remove()"></div><b>Antuérpia</b></div>
+      <div class="ponto" style="left:71.25%;top:24.17%"><div class="foto">⛪<img src="fotos/ponto-mechelen.png" alt="Mechelen" onerror="this.remove()"></div><b>Mechelen</b></div>
       <div class="ponto" style="left:73.75%;top:45.42%"><div class="foto">🏛️<img src="fotos/ponto-leuven.jpg" alt="Leuven" onerror="this.remove()"></div><b>Leuven</b></div>
     </div>
   </div>
@@ -163,22 +163,22 @@ const WHATSAPP="5517992150909";           // seu WhatsApp com DDI+DDD, só núme
    Fotos: coloque em fotos/ID.jpg (ex.: fotos/gravensteen.jpg) */
 const S=[
 {title:"Nos ajude com o transporte",sub:"Cada trecho de trem da nossa viagem",items:[
- {id:"bru-gnt",n:"Bruxelas → Ghent",p:120,t:1,got:0,e:"🚆",img:"trem4.jpeg"},
- {id:"gnt-brg",n:"Ghent → Bruges",p:100,t:1,got:0,e:"🚆",img:"trem5.jpeg"},
+ {id:"bru-gnt",n:"Bruxelas → Ghent",p:150,t:1,got:0,e:"🚆",img:"trem4.jpeg"},
+ {id:"gnt-brg",n:"Ghent → Bruges",p:150,t:1,got:0,e:"🚆",img:"trem5.jpeg"},
  {id:"brg-bru",n:"Bruges → Bruxelas",p:150,t:1,got:0,e:"🚆",img:"trem3.jpeg"},
  {id:"bru-ant",n:"Bruxelas → Mechelen → Antuérpia",p:180,t:1,got:0,e:"🚆",img:"trem1.jpeg"},
- {id:"bru-leu",n:"Bruxelas → Leuven",p:100,t:1,got:0,e:"🚆",img:"trem2.jpeg"},
- {id:"publico",n:"Transporte público",p:150,t:1,got:0,e:"🚌",img:"tram.jpeg"},
- {id:"bike-joao",n:"Aluguel de bicicleta para o João",p:250,t:1,got:0,e:"🚲",img:"bikejoao.jpeg"},
- {id:"bike-juli",n:"Aluguel de bicicleta para a Juliana",p:250,t:1,got:0,e:"🚲",img:"bikeju.jpeg"}]},
+ {id:"bru-leu",n:"Bruxelas → Leuven",p:150,t:1,got:0,e:"🚆",img:"trem2.jpeg"},
+ {id:"publico",n:"Transporte público",p:300,t:1,got:0,e:"🚌",img:"tram.jpeg"},
+ {id:"bike-joao",n:"Aluguel de bicicleta para o João",p:150,t:1,got:0,e:"🚲",img:"bikejoao.jpeg"},
+ {id:"bike-juli",n:"Aluguel de bicicleta para a Juliana",p:150,t:1,got:0,e:"🚲",img:"bikeju.jpeg"}]},
 {title:"Nos ajude com a alimentação",sub:"Para comermos bem em cada cidade",items:[
- {id:"comida",n:"Cota de alimentação",p:200,t:30,got:0,e:"🍽️",img:"comida.jpeg",prize:"🎁 Cada cota = 1 número no sorteio de uma garrafa de vinho francês + chocolate belga"}]},
-{title:"Degustação de chocolate belga e waffles",sub:"Uma tradição belga: o país tem uma das culturas chocolateiras mais admiradas do mundo, dos pralinés artesanais aos waffles quentinhos de Bruxelas e de Liège.",items:[
- {id:"waffle",n:"Cota de chocolate e waffles",p:100,t:8,got:0,e:"🧇",prize:"🎁 Sorteio de chocolate belga"}]},
+ {id:"comida",n:"Cota de alimentação",p:200,t:35,got:0,e:"🍽️",img:"comida.jpeg",prize:"🎁 Cada cota = 1 número no sorteio de uma garrafa de vinho francês + chocolate belga"}]},
+{title:"Degustação de chocolate belga, waffles e batatas fritas",sub:"Uma tradição belga: o país tem uma das culturas chocolateiras mais admiradas do mundo, dos pralinés artesanais aos waffles quentinhos de Bruxelas e de Liège.",items:[
+ {id:"waffle",n:"Cota de chocolate e waffles",p:100,t:10,got:0,e:"🧇",prize:"🎁 Sorteio de chocolate belga"}]},
 {title:"Degustação de cerveja belga",sub:"As cervejas belgas são feitas para ser apreciadas com calma e estão entre as melhores do mundo, com mais de mil rótulos. Há trapistas, dubbels, tripels, witbiers, lambics e muito mais, e quase toda cidade tem a sua cervejaria.",items:[
- {id:"beer",n:"Cota de cerveja belga",p:100,t:8,got:0,e:"🍺",prize:"🎁 Sorteio de uma garrafa de cerveja belga"}]},
+ {id:"beer",n:"Cota de cerveja belga",p:100,t:10,got:0,e:"🍺",prize:"🎁 Sorteio de uma garrafa de cerveja belga"}]},
 {title:"Lembrancinhas",sub:"Para trazer um pedacinho da Bélgica",items:[
- {id:"lembranca",n:"Lembrancinhas",p:250,t:1,got:0,e:"🎁",img:"lembrancinhas.jpeg"}]},
+ {id:"lembranca",n:"Lembrancinhas",p:300,t:1,got:0,e:"🎁",img:"lembrancinhas.jpeg"}]},
 {title:"Atrações",sub:"Experiências que queremos viver",items:[
  {id:"museu-choco",n:"Museu do Chocolate (Bruxelas)",p:200,t:1,got:0,e:"🍫"},
  {id:"catedral",n:"Catedral de Nossa Senhora (Antuérpia)",p:150,t:1,got:0,e:"⛪"},
@@ -187,8 +187,7 @@ const S=[
  {id:"belfort",n:"Campanário de Ghent",p:150,t:1,got:0,e:"🔔"},
  {id:"barco",n:"Passeio de barco pelos canais de Bruges",p:200,t:1,got:0,e:"⛴️"},
  {id:"santo-sangue",n:"Basílica do Santo Sangue (Bruges)",p:150,t:1,got:0,e:"✝️"}]},
-{title:"Hospedagem",sub:"Para termos um cantinho aconchegante",items:[
- {id:"hotel",n:"Cota de hospedagem",p:150,t:10,got:0,e:"🛏️",img:"hotel.jpeg",prize:"🎁 Cada cota = 1 número no sorteio de cerveja belga + chocolate"}]}
+
 ];
 
 /* ============ CÓDIGO ============ */
